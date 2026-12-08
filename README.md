@@ -1,4 +1,3 @@
-````markdown
 # Hi there, I'm Devanand Singh 👋
 
 ### Aspiring AI Engineer 🤖 | Machine Learning | Deep Learning | Generative AI
@@ -31,7 +30,6 @@ I enjoy working on end-to-end AI applications, from data preprocessing and model
 ## 💻 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
@@ -240,22 +238,22 @@ Generative AI
 RAG + LLM Applications
         ↓
 AI Application Deployment
-````
+```
 
 ---
 
 # 🎯 Areas of Interest
 
-* 🤖 Artificial Intelligence
-* 📊 Data Science
-* 🧠 Machine Learning
-* 🔥 Deep Learning
-* 👁️ Computer Vision
-* ✨ Generative AI
-* 🦜 RAG & LLM Applications
-* 📈 Data Analytics
-* 💻 Software Development
-* 🧩 Problem Solving
+- 🤖 Artificial Intelligence
+- 📊 Data Science
+- 🧠 Machine Learning
+- 🔥 Deep Learning
+- 👁️ Computer Vision
+- ✨ Generative AI
+- 🦜 RAG & LLM Applications
+- 📈 Data Analytics
+- 💻 Software Development
+- 🧩 Problem Solving
 
 ---
 
@@ -263,9 +261,9 @@ AI Application Deployment
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Iamdeva7250&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Iamdeva7250&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iamdeva7250&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Iamdeva7250&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
 
 </div>
 
@@ -275,7 +273,7 @@ AI Application Deployment
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Iamdeva7250&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Iamdeva7250&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -286,15 +284,15 @@ AI Application Deployment
 <p align="left">
 
 <a href="https://linkedin.com/in/iamdeva7250">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 <a href="mailto:iamdeva7250@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <a href="https://github.com/Iamdeva7250">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 </p>
@@ -310,6 +308,3 @@ AI Application Deployment
 ### ⭐ Thanks for visiting my profile!
 
 **Keep Learning • Keep Building • Keep Improving 🚀**
-
-```
-```
