@@ -1,7 +1,7 @@
 ````markdown
 # Hi there, I'm Devanand Singh 👋
 
-### Aspiring AI Engineer & Data Scientist 🤖 | Machine Learning | Deep Learning | Generative AI
+### Aspiring AI Engineer 🤖 | Machine Learning | Deep Learning | Generative AI
 
 Welcome to my GitHub profile!
 
